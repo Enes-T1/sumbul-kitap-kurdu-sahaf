@@ -1,22 +1,23 @@
+:root { --ana: #1f4d3a; --vurgu: #dce9e1; --zemin: #f3f6f4; --yazi: #1d2b24; --cizgi: #c5d5cb; --baslik-font: Georgia, serif; --metin-font: Verdana, sans-serif; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font-family: Georgia, serif;
+  font-family: var(--metin-font);
   line-height: 1.6;
-  background: #f3f6f4;
-  color: #1d2b24;
+  background: var(--zemin);
+  color: var(--yazi);
   overflow-wrap: break-word;
 }
 
-.ust-bant, .alt-bilgi { background: #1f4d3a; color: #fff; padding: 16px 24px; }
+.ust-bant, .alt-bilgi { background: var(--ana); color: #fff; padding: 16px 24px; }
 .ust-bant { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 .ust-bant nav { display: flex; flex-wrap: wrap; gap: 16px; }
 .ust-bant a { color: #fff; }
 
-.kahraman { padding: 48px 24px; background: #dce9e1; text-align: center; }
+.kahraman { padding: 48px 24px; background: var(--vurgu); text-align: center; }
 
-.kartlar { display: flex; flex-wrap: wrap; gap: 16px; padding: 24px; }
-.kart { flex: 1 1 220px; background: #fff; border: 1px solid #c5d5cb; border-radius: 6px; padding: 16px; }
+.kartlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; padding: 24px; max-width: 1100px; margin: 0 auto; }
+.kart { background: #fff; border: 1px solid var(--cizgi); border-radius: 6px; padding: 16px; }
 .kart h2 { font-size: 1.2rem; }
 .fiyat { font-weight: bold; }
 
@@ -24,3 +25,22 @@ body {
 .icerik { flex: 3 1 320px; }
 .yan-sutun { flex: 1 1 200px; }
 .yan-sutun ul { list-style-position: inside; }
+
+/* 9. hafta: telefon uyumu */
+@media (max-width: 600px) {
+  .ust-bant { flex-direction: column; }
+  .kahraman { padding: 32px 16px; }
+  .kahraman h1 { font-size: 1.5rem; }
+  .kartlar, .orta { padding: 16px; }
+  .yan-sutun { order: -1; min-width: 0; }
+  .yan-sutun ul { display: flex; gap: 8px; overflow-x: auto; list-style: none; padding-bottom: 8px; }
+  .yan-sutun li { flex: 0 0 auto; }
+}
+
+h1, h2 { font-family: var(--baslik-font); }
+.arama { max-width: 600px; margin: 0 auto; padding: 24px 16px 0; }
+.arama input { width: 100%; padding: 10px; font: inherit; border: 2px solid var(--ana); border-radius: 6px; }
+.yan-sutun ul { list-style: none; }
+.yan-sutun button { font: inherit; white-space: nowrap; cursor: pointer; margin: 2px 0; padding: 4px 14px; border: 1px solid var(--ana); border-radius: 20px; background: #fff; color: var(--yazi); }
+.yan-sutun button[aria-pressed="true"] { background: var(--ana); color: #fff; }
+.kart[hidden] { display: none; }

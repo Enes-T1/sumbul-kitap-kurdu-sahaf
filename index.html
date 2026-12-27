@@ -22,26 +22,32 @@
     <p>4.000’den fazla ikinci el kitap, dar ve uzun bir dükkânda.</p>
   </section>
 
+  <div class="arama">
+    <label for="ara">Kitap ya da yazar adı</label>
+    <input type="search" id="ara">
+    <p id="sonuc" role="status"></p>
+  </div>
+
   <section id="kitaplar" class="kartlar">
-    <article class="kart">
+    <article class="kart" data-kategori="Roman">
       <h2>Tutunamayanlar</h2>
       <p>Oğuz Atay</p>
       <p>Durumu: iyi</p>
       <p class="fiyat">180 TL</p>
     </article>
-    <article class="kart">
+    <article class="kart" data-kategori="Tarih">
       <h2>Nutuk</h2>
       <p>1960 baskısı</p>
       <p>Durumu: orta</p>
       <p class="fiyat">450 TL</p>
     </article>
-    <article class="kart">
+    <article class="kart" data-kategori="Çocuk">
       <h2>Küçük Prens</h2>
       <p>Antoine de Saint-Exupéry</p>
       <p>Durumu: yıpranmış</p>
       <p class="fiyat">40 TL</p>
     </article>
-    <article class="kart">
+    <article class="kart" data-kategori="Ders kitapları">
       <h2>Bilgisayar Ağları</h2>
       <p>Ders kitabı</p>
       <p>Durumu: iyi</p>
@@ -58,12 +64,13 @@
     <aside class="yan-sutun">
       <h2>Kategoriler</h2>
       <ul>
-        <li>Roman</li>
-        <li>Tarih</li>
-        <li>Şiir</li>
-        <li>Çocuk</li>
-        <li>Ders kitapları</li>
-        <li>Yabancı dil</li>
+        <li><button type="button" aria-pressed="true">Tümü</button></li>
+        <li><button type="button" aria-pressed="false">Roman</button></li>
+        <li><button type="button" aria-pressed="false">Tarih</button></li>
+        <li><button type="button" aria-pressed="false">Şiir</button></li>
+        <li><button type="button" aria-pressed="false">Çocuk</button></li>
+        <li><button type="button" aria-pressed="false">Ders kitapları</button></li>
+        <li><button type="button" aria-pressed="false">Yabancı dil</button></li>
       </ul>
     </aside>
   </div>
@@ -72,5 +79,6 @@
     <p>Kitap Kurdu Sahaf. Firma ve kişiler hayalidir, ders projesi için hazırlanmıştır.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
