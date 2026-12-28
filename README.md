@@ -4,14 +4,14 @@
 <img width="1897" height="1031" alt="Grid-Garden_Enes:png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" />
 <br>
 ## 10. hafta - Erişilebilirlik raporu
-Erişilebilirlik puanı: 100
-İlk tarama: Best Practices 96, SEO 90vicon.ico 404 hatası giderildi.
+Erişilebilirlik puanı: 100 <br>
+İlk tarama: Best Practices 96, SEO 90vicon.ico 404 hatası giderildi. <br>
 Düzeltme sonrası: Best Practices 100, SEO 100 
 
 <br>
-Düzelttiklerimiz:
-1. Meta açıklama eklendi.
-2. Site simgesi eklenerek favicon.ico 404 hatası giderildi.
+Düzelttiklerimiz: <br>
+1. Meta açıklama eklendi. <br>
+2. Site simgesi eklenerek favicon.ico 404 hatası giderildi. <br>
 3. Klavyeyle gezinme için odak çerçevesi eklendi.
 <br> 
 <h1>İlk tarama:</h1> 
