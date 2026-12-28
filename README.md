@@ -10,7 +10,8 @@ Düzeltme sonrası: Best Practices 100, SEO 100
 
 Düzelttiklerimiz:
 1. Meta açıklama eklendi.
-2. Site simgesi eklenerek faak çerçevesi eklendi.
+2. Site simgesi eklenerek faak çerçevesi eklendi. 
+<br> 
 <h1>İlk tarama:</h1> 
 <img width="1917" height="1198" alt="Ekran görüntüsü 2026-12-28 053258" src="https://github.com/user-attachments/assets/6cca120c-3a17-41b4-9c2d-c7bce927a594" />
 <h1>Düzeltme sonrası:</h1>  
