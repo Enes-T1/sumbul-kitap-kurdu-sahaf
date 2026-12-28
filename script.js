@@ -34,7 +34,7 @@ for (let i = 0; kitaplar.length < 4000; i++) {
 
 const ara = document.getElementById('ara');
 const liste = document.getElementById('kitaplar');
-const dugmeler = document.querySelectorAll('.yan-sutun button');
+const secim = document.getElementById('kategori');
 const dahaFazla = document.createElement('button');
 dahaFazla.type = 'button';
 dahaFazla.textContent = 'Daha fazla kitap göster';
@@ -62,10 +62,9 @@ function goster() {
 
 ara.addEventListener('input', () => { sinir = 24; goster(); });
 dahaFazla.addEventListener('click', () => { sinir += 24; goster(); });
-dugmeler.forEach(d => d.addEventListener('click', () => {
-  kategori = d.textContent;
+secim.addEventListener('change', () => {
+  kategori = secim.value;
   sinir = 24;
-  dugmeler.forEach(x => x.setAttribute('aria-pressed', x === d));
   goster();
-}));
+});
 goster();

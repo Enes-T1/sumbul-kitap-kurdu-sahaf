@@ -25,6 +25,8 @@
   <div class="arama">
     <label for="ara">Kitap ya da yazar adı</label>
     <input type="search" id="ara">
+    <label for="kategori">Kategori</label>
+    <select id="kategori" style="width:100%;padding:10px;font:inherit;border:2px solid var(--ana);border-radius:6px;background:#fff"><option>Tümü</option><option>Roman</option><option>Tarih</option><option>Şiir</option><option>Çocuk</option><option>Ders kitapları</option><option>Yabancı dil</option></select>
     <p id="sonuc" role="status"></p>
   </div>
 
@@ -62,16 +64,10 @@
       <p>Öğrenciler, öğretmenler, koleksiyoncular ve ucuz ders kitabı arayanlar için.</p>
     </main>
     <aside class="yan-sutun">
-      <h2>Kategoriler</h2>
-      <ul>
-        <li><button type="button" aria-pressed="true">Tümü</button></li>
-        <li><button type="button" aria-pressed="false">Roman</button></li>
-        <li><button type="button" aria-pressed="false">Tarih</button></li>
-        <li><button type="button" aria-pressed="false">Şiir</button></li>
-        <li><button type="button" aria-pressed="false">Çocuk</button></li>
-        <li><button type="button" aria-pressed="false">Ders kitapları</button></li>
-        <li><button type="button" aria-pressed="false">Yabancı dil</button></li>
-      </ul>
+      <h2>Kitap durumları</h2>
+      <p><strong>İyi:</strong> temiz ve sağlam.</p>
+      <p><strong>Orta:</strong> kullanım izi var.</p>
+      <p><strong>Yıpranmış:</strong> belirgin şekilde eskimiş.</p>
     </aside>
   </div>
 
