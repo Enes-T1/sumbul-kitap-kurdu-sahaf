@@ -6,9 +6,8 @@
 ## 10. hafta - Erişilebilirlik raporu
 Erişilebilirlik puanı: 100
 İlk tarama: Best Practices 96, SEO 90vicon.ico 404 hatası giderildi.
-Düzeltme sonrası: Best Practices 100, SEO 100
+Düzeltme sonrası: Best Practices 100, SEO 100 <br>
 
-<br>
 
 Düzelttiklerimiz:
 1. Meta açıklama eklendi.
