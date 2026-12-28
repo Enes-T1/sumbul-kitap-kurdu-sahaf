@@ -9,7 +9,7 @@ Erişilebilirlik puanı: 100 <br>
 Düzeltme sonrası: Best Practices 100, SEO 100 
 
 <br>
-Düzelttiklerimiz: <br>
+<h2>Düzelttiklerimiz:</h2> <br>
 1. Meta açıklama eklendi. <br>
 2. Site simgesi eklenerek favicon.ico 404 hatası giderildi. <br>
 3. Klavyeyle gezinme için odak çerçevesi eklendi.
