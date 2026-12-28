@@ -44,3 +44,6 @@ h1, h2 { font-family: var(--baslik-font); }
 .yan-sutun button { font: inherit; white-space: nowrap; cursor: pointer; margin: 2px 0; padding: 4px 14px; border: 1px solid var(--ana); border-radius: 20px; background: #fff; color: var(--yazi); }
 .yan-sutun button[aria-pressed="true"] { background: var(--ana); color: #fff; }
 .kart[hidden] { display: none; }
+
+/* Klavyeyle gezinirken seçili öğe belli olsun */
+a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px solid #e09a00; outline-offset: 2px; }
