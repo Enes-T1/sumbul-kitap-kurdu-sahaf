@@ -13,5 +13,5 @@ Düzelttiklerimiz:
 3. Klavyeyle gezinme için odak çerçevesi eklendi.
 İlk tarama:
 <img width="1917" height="1198" alt="Ekran görüntüsü 2026-12-28 053258" src="https://github.com/user-attachments/assets/6cca120c-3a17-41b4-9c2d-c7bce927a594" />
-Düzeltme sonrası:
+<h1>Düzeltme sonrası:</h1>  
 <img width="696" height="1053" alt="Ekran görüntüsü 2026-12-28 053837" src="https://github.com/user-attachments/assets/501f9f4a-e0d4-4f2c-afc0-732b7ccdba10" />
